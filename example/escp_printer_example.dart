@@ -19,7 +19,7 @@ void main() {
     "[C]================================",
     "[L]",
     "[L]<font size='big'>Customer :</font>",
-    "[L]Raymond DUPONT",
+    "[L]<c>Raymond DUPONT</c>",
     "[L]5 rue des girafes",
     "[L]31547 PERPETES",
     "[L]Tel : +33801201456",

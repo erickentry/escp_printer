@@ -18,6 +18,8 @@ extension StringExtension on String {
         .replaceAll(RegExp(r'</[Uu]>'), EscCommand.underlineOff.value)
         .replaceAll(RegExp(r'<[Ii]>'), EscCommand.italicOn.value)
         .replaceAll(RegExp(r'</[Ii]>'), EscCommand.italicOff.value)
+        .replaceAll(RegExp(r'<[Cc]>'), EscCommand.condensedOn.value)
+        .replaceAll(RegExp(r'</[Cc]>'), EscCommand.condensedOff.value)
         .replaceAll(
           RegExp(
             "<font\\s+size\\s*=\\s*['\"]big['\"]\\s*>",
